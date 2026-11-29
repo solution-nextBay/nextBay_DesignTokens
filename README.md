@@ -44,7 +44,7 @@ Stylelint (voir plus bas) en vérifie automatiquement la plupart.
 
   `--accent-1` = `--color-nextbay-004` : vert foncé le jour (`#1c7f1a`), céladon la nuit (`#b3efb2`).
   États : `--color-success`, `--color-warning`, `--color-danger`, `--color-info`.
-  Texte sur un fond d'accent plein (bouton) : `--text-on-accent`. Orange du logo : `--logo-accent` (logo uniquement).
+  Texte sur un fond d'accent plein (bouton) : `--text-on-accent` (blanc le jour, encre foncée la nuit : les fonds d'accent s'éclaircissent la nuit, le blanc n'y tient pas 4,5:1). Orange du logo : `--logo-accent` (logo uniquement).
 
 - **Fond d'une boîte = son niveau d'imbrication**, pas une préférence :
 
