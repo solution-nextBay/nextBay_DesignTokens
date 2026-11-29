@@ -20,9 +20,11 @@
   --color-nextbay-border: light-dark(rgb(0 26 35 / 0.1), rgb(255 255 255 / 0.07));
   --color-nextbay-border-2: light-dark(rgb(0 26 35 / 0.22), rgb(255 255 255 / 0.12));
   --color-nextbay-nav-active: light-dark(#dceedb, #22332b);
-  /* Texte posé sur un fond d'accent plein (bouton principal, bouton client) : blanc dans les deux
-     modes, pas de light-dark() (donc rien à reporter dans le repli @supports). */
-  --color-nextbay-on-accent: #ffffff;
+  /* Texte posé sur un fond d'accent plein (bouton principal, bouton client) : blanc le jour, encre
+     foncée (= 002-950) la nuit. Les fonds d'accent s'éclaircissent la nuit (004 céladon, 006 orange,
+     accents 2 et 3) : le blanc y tombait à 1,3:1 (céladon), 2,6:1 (orange), 3,3:1 (sauge) et 4,0:1
+     (rouge), sous le 4,5:1 requis. Encre sur ces fonds : 14,0 / 7,1 / 5,7 / 4,7:1 (2026-11-29). */
+  --color-nextbay-on-accent: light-dark(#ffffff, #0e1512);
   /* Texte nuit vert-gris (même famille que les fonds) ; --text-muted tient ~5:1 sur --surface
      (#202425). L'ancien #6b6b80 lavande ne faisait que ~3:1 (décision du 2026-10-15). */
   --color-nextbay-text: light-dark(#18312c, #e6ebe8);
@@ -132,6 +134,7 @@
     --color-nextbay-border: rgb(255 255 255 / 0.07);
     --color-nextbay-border-2: rgb(255 255 255 / 0.12);
     --color-nextbay-nav-active: #22332b;
+    --color-nextbay-on-accent: #0e1512;
     --color-nextbay-text: #e6ebe8;
     --color-nextbay-text-muted: #8a9690;
     --color-nextbay-data-1: #b3efb2;
